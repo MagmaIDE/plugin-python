@@ -12,11 +12,10 @@
 
 (language/setup-plugin
   {:id "python"
-   :formatter {:command "black" :args @["-q" "-"]}
    :task-parser {:id "python-toolchain"
-                 :matcher @["python" "python3" "uv" "pytest" "mypy" "ruff"]}
+                 :matcher @["python" "python3" "uv" "pytest" "mypy"]}
    :doctor {:label "Python"
-            :tools ["python3" "pytest" "pylsp" "pyright-langserver" "ruff" "black" "mypy" "uv" "debugpy"]}
+            :tools ["python3" "pytest" "mypy" "uv" "debugpy"]}
    :counterpart {:fn python-counterpart-path
                  :err "Current buffer is not a .py file"}
    :test-at-cursor {:err "No test_* function found at or above cursor"}})
@@ -60,3 +59,5 @@
 (framework/register {:id "flask" :name "Flask" :kind "backend" :files [] :dep-file "pyproject.toml" :dep-keys ["flask"]})
 (framework/register {:id "fastapi-req" :name "FastAPI" :kind "backend" :files [] :dep-file "requirements.txt" :dep-keys ["fastapi"]})
 (framework/register {:id "django-req" :name "Django" :kind "backend" :files [] :dep-file "requirements.txt" :dep-keys ["django"]})
+
+(dofile (string (dyn :magma/plugin-dir) "/intel.janet"))

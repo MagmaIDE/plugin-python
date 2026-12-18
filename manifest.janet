@@ -11,8 +11,6 @@
    :entry "main.janet"
    :languages ["python"]
    :extensions {"python" ["py" "pyi" "pyw"]}
-   :lsp {"python" {:markers ["pyproject.toml" "setup.py" "requirements.txt" "Pipfile" "poetry.lock" "uv.lock"]
-                   :single-file true}}
    :toolchains [{:id "python.uv"
                  :language "python"
                  :detect ["uv.lock"]

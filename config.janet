@@ -3,7 +3,6 @@
 (option/set-default "python-indent-width" "4")
 (option/set-default "python-indent-style" "space")
 (option/set-default "python-comment-prefix" "# ")
-(option/set-default "python-lsp-command" "pylsp")
 (option/set-default "python-lsp-init-options"
   "{\"pylsp\":{\"plugins\":{\"pycodestyle\":{\"enabled\":false},\"pyflakes\":{\"enabled\":true},\"mccabe\":{\"enabled\":false}}}}")
 (option/set-default "python-interpreter" "python3")
